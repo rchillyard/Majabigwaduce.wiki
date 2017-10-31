@@ -1,1 +1,0 @@
-Quick link to the [API](https://github.com/rchillyard/Majabigwaduce/tree/master/api/index.html)
