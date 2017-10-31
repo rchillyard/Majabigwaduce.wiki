@@ -1,0 +1,2 @@
+Configuration is based on Typesafe _Config_ (as is normal with _Akka_ applications).
+Please see the _reference.conf_ file in the main/resources directory for the list of configurable parameters with their explanations.
