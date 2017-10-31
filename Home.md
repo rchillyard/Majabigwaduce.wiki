@@ -11,4 +11,6 @@ Of course, it turns out that it's a perfect application for actors and indeed de
 
 ## Learning more about _Majabigwaduce_
 
+[API](https://github.com/rchillyard/Majabigwaduce/tree/master/api/index.html)
+
 [[Introduction]]
