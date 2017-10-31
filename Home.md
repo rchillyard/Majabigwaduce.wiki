@@ -22,3 +22,5 @@ Of course, it turns out that it's a perfect application for actors and indeed de
 [[Configuration]]
 
 [[Dependencies]]
+
+[[Examples(CountWords,WebCrawler)|Examples]]
